@@ -29,7 +29,7 @@ service firebase.storage {
         isSupportedContentType();
       allow delete: if isSignedIn() && (
         request.auth.uid == userId ||
-        request.auth.token.email == 'hinatasukacoklat@gmail.com'
+        request.auth.token.email == 'triaapriliani10rpl3@gmail.com'
       );
     }
   }
