@@ -112,7 +112,7 @@ export const SUPPORTED_MIME_TYPES: Record<string, string[]> = {
 
 export const MAX_FILE_SIZE_BYTES = 25 * 1024 * 1024; // 25 MB
 export const DEFAULT_BUCKET_CAPACITY_BYTES = 5 * 1024 * 1024 * 1024; // 5 GB
-export const ADMIN_BOOTSTRAP_EMAIL = 'hinatasukacoklat@gmail.com';
+export const ADMIN_BOOTSTRAP_EMAIL = 'triaapriliani10rpl3@gmail.com';
 export const DEFAULT_USER_BUCKETS = [
   'bucket-akademik',
   'bucket-dosen',
